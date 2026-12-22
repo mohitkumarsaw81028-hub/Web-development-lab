@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #eef2f7; text-align: center; padding: 30px; }
+        .calc { background: #fff; max-width: 350px; margin: auto; padding: 25px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        input { width: 90%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 8px; font-size: 16px; }
+        button { padding: 10px 16px; margin: 5px; font-size: 18px; border: none; border-radius: 8px; background: #2563eb; color: #fff; cursor: pointer; }
+        button:hover { background: #1e40af; }
+        #result { font-size: 20px; font-weight: bold; margin-top: 15px; color: #1e293b; }
+    </style>
+</head>
+<body>
+    <div class="calc">
+        <h2>Simple Calculator</h2>
+        <input type="number" id="num1" placeholder="Enter First Number">
+        <input type="number" id="num2" placeholder="Enter Second Number"><br>
+
+        <button id="addBtn">+</button>
+        <button id="subBtn">-</button>
+        <button id="mulBtn">×</button>
+        <button id="divBtn">÷</button>
+
+        <p id="result">Result: -</p>
+    </div>
+
+    <script>
+        function getNumbers() {
+            const n1 = parseFloat(document.getElementById("num1").value);
+            const n2 = parseFloat(document.getElementById("num2").value);
+            return [n1, n2];
+        }
+        function showResult(text) {
+            document.getElementById("result").textContent = "Result: " + text;
+        }
+        function add() {
+            const [n1, n2] = getNumbers();
+            showResult(n1 + n2);
+        }
+        function subtract() {
+            const [n1, n2] = getNumbers();
+            showResult(n1 - n2);
+        }
+        function multiply() {
+            const [n1, n2] = getNumbers();
+            showResult(n1 * n2);
+        }
+        function divide() {
+            const [n1, n2] = getNumbers();
+            // Conditional statement to prevent division by zero
+            if (n2 === 0) {
+                showResult("Cannot divide by zero!");
+            } else {
+                showResult(n1 / n2);
+            }
+        }
+
+        // addEventListener() for button clicks
+        document.getElementById("addBtn").addEventListener("click", add);
+        document.getElementById("subBtn").addEventListener("click", subtract);
+        document.getElementById("mulBtn").addEventListener("click", multiply);
+        document.getElementById("divBtn").addEventListener("click", divide);
+    </script>
+</body>
+</html>

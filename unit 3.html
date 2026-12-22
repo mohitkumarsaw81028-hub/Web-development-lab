@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Card</title>
+    <style>
+        * { box-sizing: border-box; font-family: Arial, sans-serif; }
+        body { background: #eef2f7; margin: 0; padding: 20px; }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 90vh;
+        }
+
+        /* CSS Box Model: margin, padding, border */
+        .card {
+            background: #ffffff;
+            width: 320px;
+            margin: 20px;
+            padding: 25px;
+            border: 2px solid #2563eb;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        /* Hover Effect */
+        .card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            border-color: #1e40af;
+        }
+
+        .card img {
+            width: 120px; height: 120px;
+            border-radius: 50%;
+            border: 3px solid #2563eb;
+            object-fit: cover;
+        }
+
+        .card h2 { color: #1e293b; margin: 12px 0 5px; }
+        .card p { color: #475569; margin: 5px 0; }
+        .badge {
+            display: inline-block;
+            background: #2563eb; color: #fff;
+            padding: 6px 14px; border-radius: 20px;
+            font-size: 14px; margin-top: 10px;
+        }
+
+        /* Responsive - Media Query */
+        @media (max-width: 500px) {
+            .card { width: 95%; padding: 18px; }
+            .card img { width: 100px; height: 100px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <img src="./Desktop/mohit.img.jpeg" alt="Student Photo">
+            <h2>Mohit Kumar Saw</h2>
+            <p><b>Course:</b> B.Tech - Computer Science</p>
+            <p><b>University:</b> Rungta International Skills University, Bhilai</p>
+            <p><b>ERP No:</b> RU-26-00754</p>
+            <p><b>Email:</b> mohit.kumar.saw@rungta.org</p>
+            <span class="badge">Web Development Student</span>
+        </div>
+    </div>
+</body>
+</html>

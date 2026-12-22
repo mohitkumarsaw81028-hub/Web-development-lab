@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Fest 2026 - Registration</title>
+</head>
+<body>
+    <h1>Tech Fest 2026 - Online Event Registration</h1>
+    <p>Join our college Tech Fest! Coding, Web Design, Gaming and Cultural events. Register now to book your seat.</p>
+
+    <form>
+        <label for="name">Participant Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com" required><br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required><br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <label>Event Category:</label><br>
+        <input type="radio" id="coding" name="category" value="Coding" required>
+        <label for="coding">Coding</label><br>
+        <input type="radio" id="webdesign" name="category" value="Web Design">
+        <label for="webdesign">Web Design</label><br>
+        <input type="radio" id="gaming" name="category" value="Gaming">
+        <label for="gaming">Gaming</label><br>
+        <input type="radio" id="cultural" name="category" value="Cultural">
+        <label for="cultural">Cultural</label><br><br>
+
+        <label for="event">Select Event (Dropdown):</label><br>
+        <select id="event" name="event" required>
+            <option value="">-- Select Event --</option>
+            <option value="hackathon">Hackathon</option>
+            <option value="web-design">Web Design Contest</option>
+            <option value="bgmi">BGMI Tournament</option>
+            <option value="dance">Dance Competition</option>
+        </select><br><br>
+
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I accept the event terms and conditions.</label><br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
